@@ -2,7 +2,7 @@
 
 Personal portfolio of Omar Abbass, built with **React 19**, **TypeScript** and **Vite**.
 
-🔗 **Live:** https://portfolio-kappa-orcin-30.vercel.app
+🔗 **Live:** https://omarabbass.vercel.app
 
 ## Getting started
 
