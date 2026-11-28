@@ -11,7 +11,7 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 
 export default function App() {
-  const { profile, skills, projects, experience, education, courses } = portfolio;
+  const { profile, github, skills, projects, experience, education, courses } = portfolio;
 
   useEffect(() => {
     document.title = `${profile.name} — ${profile.role}`;
@@ -24,7 +24,7 @@ export default function App() {
         <Hero profile={profile} />
         <About paragraphs={profile.about} location={profile.location} languages={profile.languages} />
         <Skills groups={skills} />
-        <Projects projects={projects} />
+        <Projects projects={projects} github={github} />
         <ExperienceTimeline items={experience} />
         <Education degrees={education} courses={courses} />
         <Contact email={profile.email} socials={profile.socials} />

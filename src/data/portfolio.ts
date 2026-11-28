@@ -25,6 +25,20 @@ export const portfolio: PortfolioData = {
     ],
   },
 
+  /**
+   * Public repos are fetched from GitHub on page load and shown after the
+   * hand-written projects below. Per repo, on GitHub:
+   *  - Description  -> card text
+   *  - Website      -> "View live site" link (falls back to GitHub Pages if enabled)
+   *  - Topics       -> extra tech tags
+   *  - Topic `hide-from-portfolio` -> hides the repo
+   * Forks, archived repos and the profile README repo are skipped.
+   */
+  github: {
+    username: 'omarabbass-03',
+    hideTopic: 'hide-from-portfolio',
+  },
+
   skills: [
     { category: 'Languages', items: ['TypeScript', 'JavaScript', 'Python', 'C++', 'PHP', 'SQL'] },
     { category: 'Web development', items: ['React', 'Laravel', 'Tailwind CSS', 'Bootstrap', 'jQuery'] },
@@ -63,36 +77,7 @@ export const portfolio: PortfolioData = {
       repoUrl: 'https://github.com/omarabbass-03/WeFullStack-internship',
       featured: true,
     },
-    {
-      title: 'Employees MS',
-      description: 'A simple employees management system built with PHP.',
-      tech: ['PHP', 'HTML'],
-      repoUrl: 'https://github.com/omarabbass-03/Employees-MS',
-    },
-    {
-      title: 'Movies',
-      description: 'A simple movies website for browsing films.',
-      tech: ['JavaScript', 'HTML', 'CSS'],
-      repoUrl: 'https://github.com/omarabbass-03/Movies',
-    },
-    {
-      title: 'Steganography',
-      description: 'Simple applications of steganography for hiding and ciphering data.',
-      tech: ['Python'],
-      repoUrl: 'https://github.com/omarabbass-03/Steganography',
-    },
-    {
-      title: 'Gym Database System',
-      description: 'A simple application for a gym database system.',
-      tech: ['Database'],
-      repoUrl: 'https://github.com/omarabbass-03/Gym-Database-System',
-    },
-    {
-      title: 'Echo',
-      description: 'Echo — a website template.',
-      tech: ['HTML', 'CSS', 'JavaScript'],
-      repoUrl: 'https://github.com/omarabbass-03/Echo',
-    },
+    // All other public repos are loaded live from GitHub (see `github` above).
   ],
 
   experience: [

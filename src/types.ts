@@ -53,9 +53,17 @@ export interface Profile {
   socials: SocialLink[];
 }
 
+export interface GitHubConfig {
+  username: string;
+  /** Add this topic to a repo on GitHub to hide it from the portfolio. */
+  hideTopic: string;
+}
+
 export interface PortfolioData {
   profile: Profile;
+  github: GitHubConfig;
   skills: SkillGroup[];
+  /** Hand-written projects. Public GitHub repos are added automatically after these. */
   projects: Project[];
   experience: Experience[];
   education: Degree[];
